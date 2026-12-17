@@ -1,0 +1,1 @@
+{"name":"MDM UI 非官方展示","short_name":"UI DEMO","id":"./","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#91c6a6","theme_color":"#182925","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
