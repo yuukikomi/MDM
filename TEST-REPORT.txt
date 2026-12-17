@@ -1,0 +1,4 @@
+V2.2 測試報告
+Node.js 語法檢查：script.js、custom.js、sw.js 通過。
+Chromium DOM 測試（390×844）：即時時鐘、固定操作時間、模擬上鎖及解鎖、展示設定、圖片縮放與預覽、配色、模擬儲存後復原、紀錄查詢、移除圖片、恢復預設、非官方標示均通過，無頁面 JS 錯誤。
+限制：測試環境封鎖本機網站導覽，LocalStorage 使用替代物模擬，實際瀏覽器持久化、Service Worker 離線及 iPhone Safari 實機尚未驗證。
