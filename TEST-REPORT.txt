@@ -1,6 +1,4 @@
-V3.0 測試報告
-PASS：4 個 JavaScript 檔案語法檢查；HTML 69 個 ID 無重複，字面 ID 引用及資產路徑存在。
-PASS：Chromium DOM 測試（內嵌 HTML、模擬 LocalStorage）：上鎖及解鎖展示、固定上鎖時間、紀錄分類、文字預覽、HEX 同步、儲存、未儲存提醒、自我檢查、320/390/430/844px 寬度主畫面無水平溢出，未捕捉到 JavaScript 頁面錯誤。
-修正：離開設定時重複出現確認視窗。
-未驗證：實際瀏覽器跨次保存、PWA 安裝及離線、圖片上傳完整流程、iPhone Safari 實機、GitHub Pages 線上部署。測試環境封鎖本機 HTTP 導覽（ERR_BLOCKED_BY_ADMINISTRATOR）。
-非官方展示識別及時間紀錄均保留。本報告不是裝置查驗證明。
+V4.0 測試報告
+Node.js 語法：script.js、sw.js 通過。
+Chromium DOM 測試（set_content + 模擬 localStorage）：標題與中央文字直接替換、空白文字保留、即時預覽與主畫面一致、色碼及背景套用、模擬儲存、固定操作時間、重複狀態去重、分類查詢、320/375/390/430/600 px 無水平溢出、無效色碼拒絕儲存、JSON 設定匯入：通過。測試流程未見 JavaScript pageerror。
+限制：測試環境封鎖網站導覽（ERR_BLOCKED_BY_ADMINISTRATOR），因此實際 LocalStorage 重新整理持久化、PWA 離線快取、匯出下載、圖片處理、完整舊版遷移及 iPhone Safari 實機尚未驗證。未部署 GitHub Pages。不宣稱 100% 驗收。
